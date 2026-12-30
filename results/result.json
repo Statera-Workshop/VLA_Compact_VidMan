@@ -1,0 +1,17 @@
+{
+ "name": "rob4_vidman",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4116,
+ "chance": 0.8008,
+ "first10_loss": 0.50964,
+ "last10_loss": 0.17955,
+ "gpu_h": 0.258,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 11:14",
+ "notes": "VidMan (Wen et al. 2024): first stage video diffusion, second stage the same network as an implicit inverse dynamics model with layer-wise adapters, actions in one pass; open loop, normalised actions; 16.0 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.4 GiB; seed 777"
+}
